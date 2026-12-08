@@ -1,0 +1,74 @@
+{
+  "coefficient_sha256": "099d6bbc9e6e34e2bd8a34a2a52134c5b0269d50c11709f6d001c54015332780",
+  "G_low": "-9.93028945888765667921084243005852200555313119138400195245743E-7",
+  "G_high": "0.00899582683465388905458595750073278452166933607553272691983850",
+  "H": [
+    "0.999999994584895326790563671679271686155461747484214214266395",
+    "1.00017895027689093591177181897414982330389791922681647278336"
+  ],
+  "W_L1": [
+    "1",
+    "1.00000002868115702578731412242469909089996737969652420550119"
+  ],
+  "method": [
+    "Bargmann Fourier coefficients",
+    "parity derivative and weighted Moyal bounds"
+  ],
+  "budget": {
+    "state_and_normalization": {
+      "raw_norm_squared_exact": "28269553036454150583504859352457678405186380509442481727392520653295134949/28269553036454149273332760011886696253239742350009903329945699220681916416",
+      "raw_norm_squared_minus_one_exact": "1310172099340570982151946638159432578397446821432613218533/28269553036454149273332760011886696253239742350009903329945699220681916416",
+      "normalized_norm_squared": "1",
+      "finite_state_truncation": "0",
+      "normalization_model_error": "0",
+      "scope": "normalized finite ray of the supplied exact decimal coefficients"
+    },
+    "phase_space_tail": {
+      "omitted_sqrt_Q": "0",
+      "omitted_abs_W": "0",
+      "domain": "entire plane"
+    },
+    "quadrature_and_rounding": {
+      "quadrature_error": "0",
+      "interval_working_digits": 76,
+      "propagated_G_endpoint_error_upper": "8.33216902289608682040590661685574842948753732182432027591271E-63",
+      "total_G_width_upper_including_analytic_slack": "0.00899681986359977782025387858497579037386989138865186532003375"
+    },
+    "independent_check": {
+      "input": "coefficients only",
+      "G_interval": [
+        "-9.93028945888765667921084243005852200555313119138400195245743E-7",
+        "0.00899582683465388905458595750073278452166933607553272691983850"
+      ],
+      "strict_negative_upper": false
+    }
+  },
+  "direct_integral": {
+    "method": "Gauss-Laguerre radial and periodic angular cubature",
+    "runs": [
+      {
+        "H": "1.00000000057087393150564890733357968119980429758782991941606",
+        "W_L1": "1.0",
+        "G": "0.000000028695253597695796837588498112163556381807881409992682149741",
+        "working_digits": 60,
+        "radial_order": 20,
+        "angle_count": 49
+      },
+      {
+        "H": "1.000000000570873931505648907333766882481328656316502978149156015706176820047",
+        "W_L1": "1.000000000000000000000000000000000000000000000000000000000000001735691138359",
+        "G": "0.00000002869525359769579683759790787490140049121526818636118945517277159186789281682",
+        "working_digits": 76,
+        "radial_order": 40,
+        "angle_count": 98
+      }
+    ],
+    "absolute_changes": {
+      "H": "1.872012815e-31",
+      "W_L1": "2.350987641e-61",
+      "G": "9.409762738e-30"
+    },
+    "all_absolute_changes_below_1e-50": false,
+    "rigorous": false
+  }
+}

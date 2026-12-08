@@ -1,0 +1,64 @@
+{
+  "schema": "finite-fock-G/v1",
+  "coefficients": [
+    [
+      "0",
+      "-2"
+    ]
+  ],
+  "state": "exact decimal vector divided by its exact Euclidean norm",
+  "degree": 0,
+  "norm_squared_exact": "4",
+  "raw_norm_squared_minus_one_exact": "3",
+  "raw_to_normalized_amplitude_factor": [
+    "0.5",
+    "0.5"
+  ],
+  "normalized_norm_squared_exact": "1",
+  "fock_truncation_error": 0,
+  "model_reduction_error": 0,
+  "closure_error": 0,
+  "method": "vacuum",
+  "options": {
+    "method": "auto",
+    "radius": null,
+    "rings": 48,
+    "sectors": 64,
+    "dps": 55
+  },
+  "arithmetic": {
+    "library": "mpmath.iv",
+    "version": "1.3.0",
+    "working_bits": 474,
+    "fixed_point_fraction_bits": 199,
+    "decimal_endpoint_digits": 55
+  },
+  "A": [
+    "1",
+    "1"
+  ],
+  "integral_sqrt_Q": [
+    "5.013256549262001004831530569622090506013973481219876633",
+    "5.013256549262001004831530569622090506013973481219876634"
+  ],
+  "B_integral_abs_W": [
+    "1",
+    "1"
+  ],
+  "G": [
+    "0",
+    "0"
+  ],
+  "sign": "exact_zero",
+  "G_endpoint_arithmetic_width_upper": [
+    "0",
+    "0"
+  ],
+  "budget": {
+    "spatial_tail": 0,
+    "discretization": 0,
+    "normalized_A_B_rounding": 0
+  },
+  "input_file_sha256": "8e5251c1efea06ded1e6f56eaac1f0686a48a92d006c4b2a3dc730fa89e78e98",
+  "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a"
+}

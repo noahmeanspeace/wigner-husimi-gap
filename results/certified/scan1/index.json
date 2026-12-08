@@ -1,0 +1,280 @@
+{
+  "message_to_searcher": "Primary certification follows the raw decimal rays in this signals snapshot. Per-ray files and all alarm IDs are indexed here.",
+  "signals_sha256": "e9b11fa706e50c3210b209ad82dd0bfd44a494d946449f5aee0fa1e32f3a1757",
+  "search_complete": true,
+  "search_handoff": {
+    "file": "certification_queue.json",
+    "sha256": "26515bff30cffda8d9e01089a04c0593cd362a6fe6152eb003234f3799a0a2a3",
+    "matched_file_event_pairs": 110
+  },
+  "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+  "alarm_rows": 110,
+  "distinct_source_paths": 6,
+  "unique_rays": 6,
+  "certified": 6,
+  "sign_counts": {
+    "strict_positive": 6
+  },
+  "states": [
+    {
+      "certificate": "a1ed6f7700ebcaaac6d1307308f778a05f0e1e592dc76ac9ef24530663f9a40c.json",
+      "source": "states/a1ed6f7700ebcaaac6d1307308f778a05f0e1e592dc76ac9ef24530663f9a40c.json",
+      "aliases": [
+        "states/a1ed6f7700ebcaaac6d1307308f778a05f0e1e592dc76ac9ef24530663f9a40c.json"
+      ],
+      "input_file_sha256": "278d408ee6e5cc6b5ecedca732cb9adeda6146d922875887e8c0e4c6511dad01",
+      "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+      "certificate_file_sha256": "cd8dd47548d7f59ab2f12bcfee8177c4e815f8b1ae4454081e297e0f684e3479",
+      "options": {
+        "method": "auto",
+        "radius": 9,
+        "rings": 352,
+        "sectors": 512,
+        "dps": 55
+      },
+      "alarm_ids": [
+        "outer/cat2/local0/0004",
+        "outer/cat2/local0/0005",
+        "outer/cat2/local0/0006",
+        "outer/cat2/local0/0007",
+        "outer/cat2/local0/0008",
+        "outer/cat2/local0/0009",
+        "outer/cat2/local0/0010",
+        "outer/cat2/local0/0011",
+        "outer/cat2/local0/0012",
+        "outer/cat2/local0/0013",
+        "outer/cat2/local0/0014",
+        "outer/cat2/local0/0015",
+        "outer/cat2/local0/0016",
+        "outer/cat2/local0/0017",
+        "outer/cat2/local0/0018",
+        "outer/cat2/local0/0019",
+        "outer/cat2/local0/0020",
+        "outer/cat2/local0/0021",
+        "outer/cat2/local0/0022",
+        "outer/cat2/local0/0023"
+      ],
+      "G": [
+        "0.8215491690761099410171467007038757799659242193343726146",
+        "1.018980658866929163354317506134439519709417724108593021"
+      ],
+      "sign": "strict_positive",
+      "method": "polar_cell_moments"
+    },
+    {
+      "certificate": "7c6ee0d302ad8f87cada47e1c82fd5657b192c0fb2eba06a0933daf07bb3d040.json",
+      "source": "states/7c6ee0d302ad8f87cada47e1c82fd5657b192c0fb2eba06a0933daf07bb3d040.json",
+      "aliases": [
+        "states/7c6ee0d302ad8f87cada47e1c82fd5657b192c0fb2eba06a0933daf07bb3d040.json"
+      ],
+      "input_file_sha256": "1eeae2f8dbd2a38aca75078e5c25bfc02d6d5a3f7a27c4e9272e3013b3cf94b6",
+      "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+      "certificate_file_sha256": "7a9167ca9944916327d9e6fda34f810891884cb5696fb76b6079d344533e0498",
+      "options": {
+        "method": "auto",
+        "radius": 9,
+        "rings": 352,
+        "sectors": 512,
+        "dps": 55
+      },
+      "alarm_ids": [
+        "outer/cat2/local0/0000",
+        "outer/cat2/sample/0005"
+      ],
+      "G": [
+        "0.7963937676725449324647027661675635685223291925136971608",
+        "0.9409197604484619792339571490616910401060222986727385739"
+      ],
+      "sign": "strict_positive",
+      "method": "polar_cell_moments"
+    },
+    {
+      "certificate": "099d6bbc9e6e34e2bd8a34a2a52134c5b0269d50c11709f6d001c54015332780.json",
+      "source": "states/099d6bbc9e6e34e2bd8a34a2a52134c5b0269d50c11709f6d001c54015332780.json",
+      "aliases": [
+        "states/099d6bbc9e6e34e2bd8a34a2a52134c5b0269d50c11709f6d001c54015332780.json"
+      ],
+      "input_file_sha256": "d4f6cad58de8fffecdb31ac558d10163fa7ef98bbadf8426ff32e7e348b69411",
+      "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+      "certificate_file_sha256": "a5ab85a34bf0e1fea24980938eb69e9aa34c10a6e601a2a29125c47b3f7e1e59",
+      "options": {
+        "method": "auto",
+        "radius": 9,
+        "rings": 352,
+        "sectors": 512,
+        "dps": 55
+      },
+      "alarm_ids": [
+        "outer/cat4/local1/0005",
+        "outer/cat4/local1/0006",
+        "outer/cat4/local1/0007",
+        "outer/cat4/local1/0008",
+        "outer/cat4/local1/0009",
+        "outer/cat4/local1/0010",
+        "outer/cat4/local1/0011",
+        "outer/cat4/local1/0012",
+        "outer/cat4/local1/0013",
+        "outer/cat4/local1/0014",
+        "outer/cat4/local1/0015",
+        "outer/cat4/local1/0016",
+        "outer/cat4/local1/0017",
+        "outer/cat4/local1/0018",
+        "outer/cat4/local1/0019",
+        "outer/cat4/local1/0020",
+        "outer/cat4/local1/0021",
+        "outer/cat4/local1/0022",
+        "outer/cat4/local1/0023"
+      ],
+      "G": [
+        "2.869525265732669623039948871298588813493234626287239829E-8",
+        "2.870059654493684848229132817627254628838857279833580906E-8"
+      ],
+      "sign": "strict_positive",
+      "method": "zero_free_disk"
+    },
+    {
+      "certificate": "145ce98ec043cc63c8d5959e80d0e9630889334b6f96cd59919180154fdebf2d.json",
+      "source": "states/145ce98ec043cc63c8d5959e80d0e9630889334b6f96cd59919180154fdebf2d.json",
+      "aliases": [
+        "states/145ce98ec043cc63c8d5959e80d0e9630889334b6f96cd59919180154fdebf2d.json"
+      ],
+      "input_file_sha256": "a1829677047696fcc3051cce40d07eb33ea325c5ba284774828086d0ea2188fd",
+      "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+      "certificate_file_sha256": "901382def719d57631e421e4935fa0b7d5c0288affcf84ae65ab57473e4880ca",
+      "options": {
+        "method": "auto",
+        "radius": 9,
+        "rings": 352,
+        "sectors": 512,
+        "dps": 55
+      },
+      "alarm_ids": [
+        "inner/cat2/local0/0000",
+        "inner/cat2/local0/0003",
+        "inner/cat2/local0/0004",
+        "inner/cat2/local0/0005",
+        "inner/cat2/local0/0006",
+        "inner/cat2/local0/0007",
+        "inner/cat2/local0/0008",
+        "inner/cat2/local0/0009",
+        "inner/cat2/local0/0010",
+        "inner/cat2/local0/0011",
+        "inner/cat2/local0/0012",
+        "inner/cat2/local0/0013",
+        "inner/cat2/local0/0014",
+        "inner/cat2/local0/0015",
+        "inner/cat2/local0/0016",
+        "inner/cat2/local0/0017",
+        "inner/cat2/local0/0018",
+        "inner/cat2/local0/0019",
+        "inner/cat2/local0/0020",
+        "inner/cat2/local0/0021",
+        "inner/cat2/local0/0022",
+        "inner/cat2/local0/0023",
+        "inner/cat2/sample/0000"
+      ],
+      "G": [
+        "0.000001349690922836225878217500470706345970123038286834304067",
+        "0.000001352542521606131044126840309359158419176542593521193235"
+      ],
+      "sign": "strict_positive",
+      "method": "polar_cell_moments"
+    },
+    {
+      "certificate": "994239fcd66eba2a6cb40a10c30c7950d53e97a8b2f185c9c5a8f14a0a8159ed.json",
+      "source": "states/994239fcd66eba2a6cb40a10c30c7950d53e97a8b2f185c9c5a8f14a0a8159ed.json",
+      "aliases": [
+        "states/994239fcd66eba2a6cb40a10c30c7950d53e97a8b2f185c9c5a8f14a0a8159ed.json"
+      ],
+      "input_file_sha256": "a6c2cda3802cec3b18f0fa865ec2adeef8fdb91993b7f5084a182d6b71a62ee8",
+      "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+      "certificate_file_sha256": "20432caf97d97fa2c5815bb0923026ede83730d12d243295d9cf77ac4140e43d",
+      "options": {
+        "method": "auto",
+        "radius": 9,
+        "rings": 352,
+        "sectors": 512,
+        "dps": 55
+      },
+      "alarm_ids": [
+        "inner/cat4/local0/0000",
+        "inner/cat4/local0/0003",
+        "inner/cat4/local0/0004",
+        "inner/cat4/local0/0005",
+        "inner/cat4/local0/0006",
+        "inner/cat4/local0/0007",
+        "inner/cat4/local0/0008",
+        "inner/cat4/local0/0009",
+        "inner/cat4/local0/0010",
+        "inner/cat4/local0/0011",
+        "inner/cat4/local0/0012",
+        "inner/cat4/local0/0013",
+        "inner/cat4/local0/0014",
+        "inner/cat4/local0/0015",
+        "inner/cat4/local0/0016",
+        "inner/cat4/local0/0017",
+        "inner/cat4/local0/0018",
+        "inner/cat4/local0/0019",
+        "inner/cat4/local0/0020",
+        "inner/cat4/local0/0021",
+        "inner/cat4/local0/0022",
+        "inner/cat4/local0/0023",
+        "inner/cat4/sample/0000"
+      ],
+      "G": [
+        "0.0001650123457007991275107478518013765189078061527286259423",
+        "0.0001690526392722359350218366742829526380257837453139279320"
+      ],
+      "sign": "strict_positive",
+      "method": "polar_cell_moments"
+    },
+    {
+      "certificate": "16046dc6a66b23b1d84912ddcba404a33b2cd1389518e19bd7cfc24eda686317.json",
+      "source": "states/16046dc6a66b23b1d84912ddcba404a33b2cd1389518e19bd7cfc24eda686317.json",
+      "aliases": [
+        "states/16046dc6a66b23b1d84912ddcba404a33b2cd1389518e19bd7cfc24eda686317.json"
+      ],
+      "input_file_sha256": "7baa11eb4bb058b8b2980308759fa0971acb73c8a3827c6fca85e228056f5e5f",
+      "implementation_sha256": "08c4e81fe0d20dd558dfa2427a5a245a32a68b9e75441e99655a942afb58fa6a",
+      "certificate_file_sha256": "2ac197b64dc4cfca97929330b360e516251ff1b8a74a31b9088ab9ec47fa3f84",
+      "options": {
+        "method": "auto",
+        "radius": 9,
+        "rings": 352,
+        "sectors": 512,
+        "dps": 55
+      },
+      "alarm_ids": [
+        "outer/cat3/local0/0000",
+        "outer/cat3/local0/0003",
+        "outer/cat3/local0/0004",
+        "outer/cat3/local0/0005",
+        "outer/cat3/local0/0006",
+        "outer/cat3/local0/0007",
+        "outer/cat3/local0/0008",
+        "outer/cat3/local0/0009",
+        "outer/cat3/local0/0010",
+        "outer/cat3/local0/0011",
+        "outer/cat3/local0/0012",
+        "outer/cat3/local0/0013",
+        "outer/cat3/local0/0014",
+        "outer/cat3/local0/0015",
+        "outer/cat3/local0/0016",
+        "outer/cat3/local0/0017",
+        "outer/cat3/local0/0018",
+        "outer/cat3/local0/0019",
+        "outer/cat3/local0/0020",
+        "outer/cat3/local0/0021",
+        "outer/cat3/local0/0022",
+        "outer/cat3/local0/0023",
+        "outer/cat3/sample/0000"
+      ],
+      "G": [
+        "0.0007704768191188333038399058951396762544740461857810225818",
+        "0.0007801004850970460015759983855178658779449415991989365255"
+      ],
+      "sign": "strict_positive",
+      "method": "polar_cell_moments"
+    }
+  ]
+}

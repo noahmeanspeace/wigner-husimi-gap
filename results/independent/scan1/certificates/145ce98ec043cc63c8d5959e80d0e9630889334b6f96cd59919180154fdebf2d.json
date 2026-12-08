@@ -1,0 +1,74 @@
+{
+  "coefficient_sha256": "145ce98ec043cc63c8d5959e80d0e9630889334b6f96cd59919180154fdebf2d",
+  "G_low": "-0.0000175981333782658164779058274658335083607346303692323018731719",
+  "G_high": "0.0347313114961448423561398857948444971635282611381414474300057",
+  "H": [
+    "0.999999963867620908419416406665109778138292600935168858458262",
+    "1.00069071894175622740823556144469434301611308220102689685585"
+  ],
+  "W_L1": [
+    "1",
+    "1.00000062794272220775761065374510736207698140441624462152345"
+  ],
+  "method": [
+    "Bargmann Fourier coefficients",
+    "parity derivative and weighted Moyal bounds"
+  ],
+  "budget": {
+    "state_and_normalization": {
+      "raw_norm_squared_exact": "411376139330301466693292657843638196693530427365838221019932257/411376139330301510538742295639337626245683966408394965837152256",
+      "raw_norm_squared_minus_one_exact": "-43845449637795699429552153539042556744817219999/411376139330301510538742295639337626245683966408394965837152256",
+      "normalized_norm_squared": "1",
+      "finite_state_truncation": "0",
+      "normalization_model_error": "0",
+      "scope": "normalized finite ray of the supplied exact decimal coefficients"
+    },
+    "phase_space_tail": {
+      "omitted_sqrt_Q": "0",
+      "omitted_abs_W": "0",
+      "domain": "entire plane"
+    },
+    "quadrature_and_rounding": {
+      "quadrature_error": "0",
+      "interval_working_digits": 76,
+      "propagated_G_endpoint_error_upper": "8.52583816978126861931342889403016696971907798176229630640362E-62",
+      "total_G_width_upper_including_analytic_slack": "0.0347489096295231081726177916223103306718889957685106797318789"
+    },
+    "independent_check": {
+      "input": "coefficients only",
+      "G_interval": [
+        "-0.0000175981333782658164779058274658335083607346303692323018731719",
+        "0.0347313114961448423561398857948444971635282611381414474300057"
+      ],
+      "strict_negative_upper": false
+    }
+  },
+  "direct_integral": {
+    "method": "Gauss-Laguerre radial and periodic angular cubature",
+    "runs": [
+      {
+        "H": "1.00000002689938922549179612355484169819726790493826956540213",
+        "W_L1": "1.00000000000000000025064854311559097074333836588774737966361",
+        "G": "0.00000135211079540889698972880664633921225971473017271609056420478",
+        "working_digits": 60,
+        "radial_order": 20,
+        "angle_count": 49
+      },
+      {
+        "H": "1.000000026899389221373900234723899852810303043348460142376515472346687785038",
+        "W_L1": "1.000000000000000000797164781300547442232770174413510748436951175143622906226",
+        "G": "0.000001352110795188173509407777743864121539898748387200124431213834482577416080474",
+        "working_digits": 76,
+        "radial_order": 40,
+        "angle_count": 98
+      }
+    ],
+    "absolute_changes": {
+      "H": "4.117895889e-18",
+      "W_L1": "5.465162382e-19",
+      "G": "2.207234803e-16"
+    },
+    "all_absolute_changes_below_1e-50": false,
+    "rigorous": false
+  }
+}

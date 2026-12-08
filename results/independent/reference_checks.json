@@ -1,0 +1,412 @@
+{
+  "near_vacuum": {
+    "coefficients": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0.08",
+        "0.06"
+      ]
+    ],
+    "G_low": "0.00125699612410869606515942620581288352714097769204442525207032",
+    "G_high": "0.00125699645135071567404902652926106374678287570267996776109434",
+    "H": [
+      "1.00002500683065411689065550383053168807658333468832533216144",
+      "1.00002500683716422721304604501837211547365236487951791147292"
+    ],
+    "W_L1": [
+      "1.00000000000000000000000000002629253588950047198789313512561",
+      "1.00000000000000000001275622331264842053526932647270520551169"
+    ],
+    "method": [
+      "Bargmann Fourier coefficients",
+      "parity derivative and weighted Moyal bounds",
+      "two-support angular mean",
+      "one-photon negative disk and split Bargmann moments",
+      "uniform quartic bounds at |c1/c0| <= 0.1"
+    ],
+    "budget": {
+      "state_and_normalization": {
+        "raw_norm_squared_exact": "101/100",
+        "raw_norm_squared_minus_one_exact": "1/100",
+        "normalized_norm_squared": "1",
+        "finite_state_truncation": "0",
+        "normalization_model_error": "0",
+        "scope": "normalized finite ray of the supplied exact decimal coefficients"
+      },
+      "phase_space_tail": {
+        "omitted_sqrt_Q": "0",
+        "omitted_abs_W": "0",
+        "domain": "entire plane"
+      },
+      "quadrature_and_rounding": {
+        "quadrature_error": "0",
+        "interval_working_digits": 76,
+        "propagated_G_endpoint_error_upper": "6.36848203736933829819998856592644379719383867540867024254512E-63",
+        "total_G_width_upper_including_analytic_slack": "3.27242019608889600323448180219641898010635542509024020000001E-10"
+      },
+      "independent_check": {
+        "input": "coefficients only",
+        "G_interval": [
+          "0.00125699612410869606515942620581288352714097769204442525207032",
+          "0.00125699645135071567404902652926106374678287570267996776109434"
+        ],
+        "strict_negative_upper": false
+      }
+    },
+    "direct_integral": {
+      "method": "split radial integral with exact angular means",
+      "runs": [
+        {
+          "H": "1.00002500683252264902990307293078819655513770763527478396944",
+          "W_L1": "1.00000000000000000000012385718724955594893855661403084864915",
+          "G": "0.00125699621803371455752843388021233261451499004866231826473562",
+          "working_digits": 60
+        },
+        {
+          "H": "1.000025006832522649029903072930788196555137707635274783969436187346108536169",
+          "W_L1": "1.000000000000000000000123857187249555948938556614030848649150557007212958919",
+          "G": "0.001256996218033714557528433880212332614514990048662318264740959365749687248332",
+          "working_digits": 76
+        }
+      ],
+      "absolute_changes": {
+        "H": "5.811217213e-62",
+        "W_L1": "7.446729136e-62",
+        "G": "5.343773955e-60"
+      },
+      "all_absolute_changes_below_1e-50": true,
+      "rigorous": false
+    }
+  },
+  "vacuum": {
+    "coefficients": [
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "G_low": "0",
+    "G_high": "0",
+    "H": [
+      "1",
+      "1"
+    ],
+    "W_L1": [
+      "1",
+      "1"
+    ],
+    "method": [
+      "Bargmann Fourier coefficients",
+      "parity derivative and weighted Moyal bounds",
+      "isolated Laguerre roots"
+    ],
+    "budget": {
+      "state_and_normalization": {
+        "raw_norm_squared_exact": "1",
+        "raw_norm_squared_minus_one_exact": "0",
+        "normalized_norm_squared": "1",
+        "finite_state_truncation": "0",
+        "normalization_model_error": "0",
+        "scope": "normalized finite ray of the supplied exact decimal coefficients"
+      },
+      "phase_space_tail": {
+        "omitted_sqrt_Q": "0",
+        "omitted_abs_W": "0",
+        "domain": "entire plane"
+      },
+      "quadrature_and_rounding": {
+        "quadrature_error": "0",
+        "interval_working_digits": 76,
+        "propagated_G_endpoint_error_upper": "0",
+        "total_G_width_upper_including_analytic_slack": "0"
+      },
+      "independent_check": {
+        "input": "coefficients only",
+        "G_interval": [
+          "0",
+          "0"
+        ],
+        "strict_negative_upper": false
+      }
+    },
+    "direct_integral": {
+      "method": "split radial integral with exact angular means",
+      "runs": [
+        {
+          "H": "1.0",
+          "W_L1": "1.0",
+          "G": "0.0",
+          "working_digits": 60
+        },
+        {
+          "H": "1.0",
+          "W_L1": "1.0",
+          "G": "0.0",
+          "working_digits": 76
+        }
+      ],
+      "absolute_changes": {
+        "H": "0.0",
+        "W_L1": "0.0",
+        "G": "0.0"
+      },
+      "all_absolute_changes_below_1e-50": true,
+      "rigorous": false
+    }
+  },
+  "fock_two": {
+    "coefficients": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "G_low": "6.81124285423885487330400614084637525756053092587380610847747",
+    "G_high": "6.81124285423885487330400614084637525756053092587380610847748",
+    "H": [
+      "1.41421356237309504880168872420969807856967187537694807317667",
+      "1.41421356237309504880168872420969807856967187537694807317668"
+    ],
+    "W_L1": [
+      "1.72898925778713407379008472584299348766644425612894820482706",
+      "1.72898925778713407379008472584299348766644425612894820482707"
+    ],
+    "method": [
+      "Bargmann Fourier coefficients",
+      "parity derivative and weighted Moyal bounds",
+      "isolated Laguerre roots"
+    ],
+    "budget": {
+      "state_and_normalization": {
+        "raw_norm_squared_exact": "1",
+        "raw_norm_squared_minus_one_exact": "0",
+        "normalized_norm_squared": "1",
+        "finite_state_truncation": "0",
+        "normalization_model_error": "0",
+        "scope": "normalized finite ray of the supplied exact decimal coefficients"
+      },
+      "phase_space_tail": {
+        "omitted_sqrt_Q": "0",
+        "omitted_abs_W": "0",
+        "domain": "entire plane"
+      },
+      "quadrature_and_rounding": {
+        "quadrature_error": "0",
+        "interval_working_digits": 76,
+        "propagated_G_endpoint_error_upper": "5.75224636268520909117091356602690233708521378065309475172709E-60",
+        "total_G_width_upper_including_analytic_slack": "1.00000000000000000497813813351203371077153047702011901018634E-59"
+      },
+      "independent_check": {
+        "input": "coefficients only",
+        "G_interval": [
+          "6.81124285423885487330400614084637525756053092587380610847747",
+          "6.81124285423885487330400614084637525756053092587380610847748"
+        ],
+        "strict_negative_upper": false
+      }
+    },
+    "direct_integral": {
+      "method": "split radial integral with exact angular means",
+      "runs": [
+        {
+          "H": "1.41421356237309504880168872420969807856967187537694807317668",
+          "W_L1": "1.72898925778713407379008472584299348766644425612894820482707",
+          "G": "6.81124285423885487330400614084637525756053092587380610847748",
+          "working_digits": 60
+        },
+        {
+          "H": "1.414213562373095048801688724209698078569671875376948073176679737990732478462",
+          "W_L1": "1.728989257787134073790084725842993487666444256128948204827068311314588542335",
+          "G": "6.811242854238854873304006140846375257560530925873806108477474247828572800077",
+          "working_digits": 76
+        }
+      ],
+      "absolute_changes": {
+        "H": "4.047919636e-62",
+        "W_L1": "5.768886067e-62",
+        "G": "1.323598653e-60"
+      },
+      "all_absolute_changes_below_1e-50": true,
+      "rigorous": false
+    }
+  },
+  "vacuum_two": {
+    "coefficients": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        ".24",
+        "-.32"
+      ]
+    ],
+    "G_low": "-27.5190828753376631255393465727248256263334205851464276386587",
+    "G_high": "27.9790425869038614880463981611950028990568583131073731712022",
+    "H": [
+      "1.00424038886149647589668421856034835311875895979913855290260",
+      "1.45370242232414954233021981075925151007575903425231521125183"
+    ],
+    "W_L1": [
+      "1",
+      "2.10344827586206896551724137931034482758620689655172413793104"
+    ],
+    "method": [
+      "Bargmann Fourier coefficients",
+      "parity derivative and weighted Moyal bounds",
+      "two-support angular mean"
+    ],
+    "budget": {
+      "state_and_normalization": {
+        "raw_norm_squared_exact": "29/25",
+        "raw_norm_squared_minus_one_exact": "4/25",
+        "normalized_norm_squared": "1",
+        "finite_state_truncation": "0",
+        "normalization_model_error": "0",
+        "scope": "normalized finite ray of the supplied exact decimal coefficients"
+      },
+      "phase_space_tail": {
+        "omitted_sqrt_Q": "0",
+        "omitted_abs_W": "0",
+        "domain": "entire plane"
+      },
+      "quadrature_and_rounding": {
+        "quadrature_error": "0",
+        "interval_working_digits": 76,
+        "propagated_G_endpoint_error_upper": "9.08386616354928575413795040245464653706793232894731848190670E-59",
+        "total_G_width_upper_including_analytic_slack": "55.4981254622415246135857447339198285253902788982538008098610"
+      },
+      "independent_check": {
+        "input": "coefficients only",
+        "G_interval": [
+          "-27.5190828753376631255393465727248256263334205851464276386587",
+          "27.9790425869038614880463981611950028990568583131073731712022"
+        ],
+        "strict_negative_upper": false
+      }
+    },
+    "direct_integral": {
+      "method": "split radial integral with exact angular means",
+      "runs": [
+        {
+          "H": "1.08751149568302352937019241883406983879232569923338509747383",
+          "W_L1": "1.10701153684854322893860403810336427651202265351914667923441",
+          "G": "1.90178740098552459474353727261969563542426446216907533482944",
+          "working_digits": 60
+        },
+        {
+          "H": "1.087511495683023529370192418834069838792325699233385097473830143250975350808",
+          "W_L1": "1.107011536848543228938604038103364276512022653519146679234413195710947898581",
+          "G": "1.901787400985524594743537272619695635424264462169075334829444317902672165233",
+          "working_digits": 76
+        }
+      ],
+      "absolute_changes": {
+        "H": "3.712964318e-62",
+        "W_L1": "6.663277904e-62",
+        "G": "1.11429213e-60"
+      },
+      "all_absolute_changes_below_1e-50": true,
+      "rigorous": false
+    }
+  },
+  "one_two": {
+    "coefficients": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "-2",
+        "1"
+      ],
+      [
+        "3",
+        "2"
+      ]
+    ],
+    "G_low": "-37.3722929440871273398469558664704128286470799254390810998421",
+    "G_high": "62.0414859139955996825164289068047651327779442938284393008655",
+    "H": [
+      "1.29432660908517300139673444342158286623347655842749244729918",
+      "1.86240497475566493326391188334352915400415881734778120302137"
+    ],
+    "W_L1": [
+      "1",
+      "3.16227766016837933199889354443271853371955513932521682685751"
+    ],
+    "method": [
+      "Bargmann Fourier coefficients",
+      "parity derivative and weighted Moyal bounds",
+      "two-support angular mean"
+    ],
+    "budget": {
+      "state_and_normalization": {
+        "raw_norm_squared_exact": "18",
+        "raw_norm_squared_minus_one_exact": "17",
+        "normalized_norm_squared": "1",
+        "finite_state_truncation": "0",
+        "normalization_model_error": "0",
+        "scope": "normalized finite ray of the supplied exact decimal coefficients"
+      },
+      "phase_space_tail": {
+        "omitted_sqrt_Q": "0",
+        "omitted_abs_W": "0",
+        "domain": "entire plane"
+      },
+      "quadrature_and_rounding": {
+        "quadrature_error": "0",
+        "interval_working_digits": 76,
+        "propagated_G_endpoint_error_upper": "9.99351050313831389698581826037130856599140170386756839501714E-59",
+        "total_G_width_upper_including_analytic_slack": "99.4137788580827270223633847732751779614250242192675204007077"
+      },
+      "independent_check": {
+        "input": "coefficients only",
+        "G_interval": [
+          "-37.3722929440871273398469558664704128286470799254390810998421",
+          "62.0414859139955996825164289068047651327779442938284393008655"
+        ],
+        "strict_negative_upper": false
+      }
+    },
+    "direct_integral": {
+      "method": "split radial integral with exact angular means",
+      "runs": [
+        {
+          "H": "1.32277491265030616095354354695352563336405852266431830606859",
+          "W_L1": "1.52992139497831902236184795243799434316480375634043115552885",
+          "G": "5.52447998883170309921874832382176006711731643585204450200968",
+          "working_digits": 60
+        },
+        {
+          "H": "1.322774912650306160953543546953525633364058522664318306068592441632155236519",
+          "W_L1": "1.529921394978319022361847952437994343164803756340431155528855074703527349252",
+          "G": "5.524479988831703099218748323821760067117316435852044502009678986108652780108",
+          "working_digits": 76
+        }
+      ],
+      "absolute_changes": {
+        "H": "5.555771971e-63",
+        "W_L1": "8.54916204e-62",
+        "G": "2.998215037e-60"
+      },
+      "all_absolute_changes_below_1e-50": true,
+      "rigorous": false
+    }
+  }
+}

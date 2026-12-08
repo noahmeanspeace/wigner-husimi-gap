@@ -1,0 +1,74 @@
+{
+  "coefficient_sha256": "7c6ee0d302ad8f87cada47e1c82fd5657b192c0fb2eba06a0933daf07bb3d040",
+  "G_low": "-228.717387702439617305916388285979230117219329664794281269212",
+  "G_high": "1143.01842792879292368934167916431354139846748061018436916869",
+  "H": [
+    "0.771352065438002946726010771523716281524415597943651266146719",
+    "6.81756981720749795016265682702653320099157766739938879642222"
+  ],
+  "W_L1": [
+    "1",
+    "9.69535971483265802814888115084531339365215098795467959053972"
+  ],
+  "method": [
+    "Bargmann Fourier coefficients",
+    "parity derivative and weighted Moyal bounds"
+  ],
+  "budget": {
+    "state_and_normalization": {
+      "raw_norm_squared_exact": "1361129467683754047763646149359251980205/1361129467683753853853498429727072845824",
+      "raw_norm_squared_minus_one_exact": "193910147719632179134381/1361129467683753853853498429727072845824",
+      "normalized_norm_squared": "1",
+      "finite_state_truncation": "0",
+      "normalization_model_error": "0",
+      "scope": "normalized finite ray of the supplied exact decimal coefficients"
+    },
+    "phase_space_tail": {
+      "omitted_sqrt_Q": "0",
+      "omitted_abs_W": "0",
+      "domain": "entire plane"
+    },
+    "quadrature_and_rounding": {
+      "quadrature_error": "0",
+      "interval_working_digits": 76,
+      "propagated_G_endpoint_error_upper": "6.39459553153949670518923811524908591105829439818438517822512E-58",
+      "total_G_width_upper_including_analytic_slack": "1371.73581563123254099525806745029277151568681027497865043791"
+    },
+    "independent_check": {
+      "input": "coefficients only",
+      "G_interval": [
+        "-228.717387702439617305916388285979230117219329664794281269212",
+        "1143.01842792879292368934167916431354139846748061018436916869"
+      ],
+      "strict_negative_upper": false
+    }
+  },
+  "direct_integral": {
+    "method": "Gauss-Laguerre radial and periodic angular cubature",
+    "runs": [
+      {
+        "H": "1.04363822042647370037720666995737347633014248681744941460234",
+        "W_L1": "1.05286952228405377876230927724128836531470688125523593816785",
+        "G": "0.912600316282157830929537176272097254277139544067460146485009",
+        "working_digits": 60,
+        "radial_order": 20,
+        "angle_count": 49
+      },
+      {
+        "H": "1.043649816453450369990058772820699625822749859529155824700320265799376226092",
+        "W_L1": "1.052401678418466611827965122003376111243250181665277216120407548961018513548",
+        "G": "0.9249668342026675310268369968076356125695714057325239883470370660725347934379",
+        "working_digits": 76,
+        "radial_order": 40,
+        "angle_count": 98
+      }
+    ],
+    "absolute_changes": {
+      "H": "1.159602698e-5",
+      "W_L1": "0.0004678438656",
+      "G": "0.01236651792"
+    },
+    "all_absolute_changes_below_1e-50": false,
+    "rigorous": false
+  }
+}

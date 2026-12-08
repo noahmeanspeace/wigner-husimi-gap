@@ -1,0 +1,75 @@
+{
+  "method": "Double-precision polar composite Gauss-Legendre (8 points per radial panel), equispaced angular FFT, direct associated Laguerre displacement matrix elements. Numerical convergence diagnostic.",
+  "states": [
+    {
+      "coefficient_sha256": "994239fcd66eba2a6cb40a10c30c7950d53e97a8b2f185c9c5a8f14a0a8159ed",
+      "input_file_sha256": "a6c2cda3802cec3b18f0fa865ec2adeef8fdb91993b7f5084a182d6b71a62ee8",
+      "primary_G": [
+        "0.0001650123457007991275107478518013765189078061527286259423",
+        "0.0001690526392722359350218366742829526380257837453139279320"
+      ],
+      "previous_independent_point": "0.0001722740130055788789546927526219164399507639906492799530367430722039411274742",
+      "runs": [
+        {
+          "radius": 11,
+          "radial_panels": 64,
+          "angular_nodes": 256,
+          "A": 1.0000067457983655,
+          "B": 1.0000068091779044,
+          "G": 0.00016794864683460106
+        },
+        {
+          "radius": 13,
+          "radial_panels": 128,
+          "angular_nodes": 512,
+          "A": 1.0000067448392733,
+          "B": 1.0000068064376004,
+          "G": 0.00016796930863274788
+        },
+        {
+          "radius": 15,
+          "radial_panels": 256,
+          "angular_nodes": 1024,
+          "A": 1.0000067448619665,
+          "B": 1.0000068054355893,
+          "G": 0.00016799563260871142
+        }
+      ]
+    },
+    {
+      "coefficient_sha256": "16046dc6a66b23b1d84912ddcba404a33b2cd1389518e19bd7cfc24eda686317",
+      "input_file_sha256": "7baa11eb4bb058b8b2980308759fa0971acb73c8a3827c6fca85e228056f5e5f",
+      "primary_G": [
+        "0.0007704768191188333038399058951396762544740461857810225818",
+        "0.0007801004850970460015759983855178658779449415991989365255"
+      ],
+      "previous_independent_point": "0.0007610410008323806508472813238786723405896277978512274624327489402790664572045",
+      "runs": [
+        {
+          "radius": 11,
+          "radial_panels": 64,
+          "angular_nodes": 256,
+          "A": 1.0000249838976405,
+          "B": 1.0000190366513853,
+          "G": 0.0007774001231748268
+        },
+        {
+          "radius": 13,
+          "radial_panels": 128,
+          "angular_nodes": 512,
+          "A": 1.0000249816483973,
+          "B": 1.0000190230363053,
+          "G": 0.0007776292453358719
+        },
+        {
+          "radius": 15,
+          "radial_panels": 256,
+          "angular_nodes": 1024,
+          "A": 1.0000249819110938,
+          "B": 1.0000190218354401,
+          "G": 0.000777672631266954
+        }
+      ]
+    }
+  ]
+}
